@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy: VutaLead</title>
+<meta name="description" content="How VutaLead collects, uses and protects information from its website and client projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy: VutaLead">
+<meta property="og:description" content="How VutaLead collects, uses and protects information from its website and client projects.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f7f7">
+<link rel="canonical" href="https://vutalead.com/privacy.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-display: swap; font-weight: 400 900;
+  src: url("assets/fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2-variations"); }
+:root {
+  --p-bg: #f5f7f7; --p-surface: #e7e9ea; --p-ink: #0a0c0f; --p-muted: #606264;
+  --p-accent: #00bcd9; --p-accent-ink: #0a0c0f; --p-action: #0a0c0f; --p-action-ink: #f5f7f7;
+  --p-inv-bg: #0a0c0f; --p-inv-surface: #17191c; --p-inv-ink: #f5f7f7; --p-inv-muted: #919395;
+  --p-inv-accent: #00bcd9; --p-inv-accent-ink: #0a0c0f; --p-inv-action: #00bcd9; --p-inv-action-ink: #0a0c0f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<!-- page CSS: only inside visuals (the logo image, the screenshot crops, the chat window) -->
+<style>
+  .nav__logo img { width: 28px; height: 28px; flex: none; }
+  .footer__brand img { width: 120px; height: auto; }
+  .hero-visual .frame__img { object-position: left top; }
+  #work .frame__img { object-position: left top; }
+  #about .frame__img { object-position: center 20%; }
+  #services .panel { --p-h: 435px; background: var(--p-surface); }
+  /* the WhatsApp agent window, at true size inside its frame */
+  .chat { min-width: 0;
+    background: var(--p-bg); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; font: 400 15px/1.45 var(--font-text); color: var(--p-ink); }
+  .chat__head { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+  .chat__head > img { width: 32px; height: 32px; border-radius: 999px; background: var(--p-ink); }
+  .chat__name { font-weight: 500; }
+  .chat__via { margin-left: auto; display: flex; align-items: center; gap: var(--s-2); color: var(--p-muted); font-size: 13px; }
+  .chat__via img { width: 18px; height: 18px; }
+  .chat__body { display: grid; gap: var(--s-3); padding: var(--s-4); }
+  .chat__msg { max-width: 84%; padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); }
+  .chat__msg--in { background: var(--p-surface); justify-self: start; }
+  .chat__msg--out { background: #d7f5fa; justify-self: end; }
+  .chat__msg time { display: block; margin-top: 2px; font-size: 13px; color: var(--p-muted); text-align: right; }
+  .chat__lead { display: flex; align-items: center; gap: var(--s-2); margin: 0 var(--s-4) var(--s-4); padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--line); border-radius: var(--r-sm); font-size: 13px; color: var(--p-muted); }
+  .chat__lead img { width: 18px; height: 18px; }
+  .work-frame { aspect-ratio: 2.75; }
+  #faq .grid + .grid { margin-top: 0; }
+  .footer__legal > span:first-child { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); }
+  .rows__value { font-variant-numeric: normal; }
+  .channels { display: flex; flex-wrap: wrap; gap: var(--s-5); align-items: center; }
+  .channels span { display: inline-flex; align-items: center; gap: var(--s-2); }
+  .channels img { width: 24px; height: 24px; }
+  .socials a { display: inline-grid; place-items: center; width: 44px; height: 44px; color: inherit; }
+  .socials svg { width: var(--icon); height: var(--icon); fill: currentColor; }
+  @media (max-width: 1023px) { .chat--second { display: none; } .work-frame { aspect-ratio: 4 / 3; } #about .frame { aspect-ratio: 2 !important; } #services .panel { --p-h: 260px; } #agents .chat { grid-column: 1 / -1; } }
+  @media (max-width: 639px) { #services .panel, #services .rows p { display: none; } #about .rows { display: none; } .channels { flex-direction: column; align-items: flex-start; } .footer__lede { display: none; } }
+</style>
+<style>.legal { max-width: 720px; padding-block: calc(var(--nav) + var(--s-9)) var(--s-9); } .legal h1 { font-size: var(--t-h2); }
+.legal h2 { font-size: var(--t-h3); margin-top: var(--s-7); } .legal p, .legal li { line-height: 1.7; } .legal ul { padding-left: var(--s-5); }</style>
+</head>
+<body>
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html"><img src="assets/img/mark.png" alt="" width="28" height="28">VutaLead</a>
+    <div class="nav__actions"><a class="btn btn--primary" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a></div>
+  </div>
+</header>
+<main id="top"><article class="wrap legal stack-4">
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated 3 September 2026. Draft pending legal review.</p>
+<p>This policy explains what information VutaLead collects, how we use it, who we share it with, and the choices you have. It applies to our website and to the services we deliver for clients.</p>
+<h2>Who We Are</h2>
+<p>VutaLead ("VutaLead," "we," "us," or "our") is a technology and digital solutions company founded by Abdulrazaq Juma, based in Dubai, UAE, providing website, software, design, marketing, and automation services primarily to businesses, schools, and hospitals/dispensaries in Tanzania.</p> <p>For any privacy question, contact us via WhatsApp or Instagram (@vutalead), see Contact us below.</p>
+<h2>Information We Collect</h2>
+<p>We collect information in the following ways:</p> <p>Information you give us directly:</p> <ul><li>Name, phone number, email address, business/institution name, when you contact us via WhatsApp, our contact form, email, or social media.</li><li>Project details you share during discovery calls or proposals.</li><li>Payment-related information when we process payments on your behalf (see Payments below: we do not store full card or mobile money PINs).</li></ul> <p>Information collected automatically when you visit our website:</p> <ul><li>Basic usage data (pages visited, device/browser type, approximate location by IP), used only to understand how the site is used and to keep it working well.</li><li>We do not use invasive tracking or sell browsing data to third parties.</li></ul>
+<h2>How We Use Your Information</h2>
+<p>We use the information we collect to:</p> <ul><li>Respond to inquiries and provide quotes and proposals.</li><li>Deliver the websites, systems, and services you have engaged us for.</li><li>Send project updates, invoices, and support communication (primarily via WhatsApp or email).</li><li>Improve our website and services.</li><li>Meet legal or regulatory obligations where applicable.</li></ul> <p>We do not sell your personal information to third parties.</p>
+<h2>How We Share Information</h2>
+<p>We may share information with:</p> <ul><li>Service providers who help us operate, for example web hosting providers (such as Vercel or Netlify), payment processors (M-Pesa, Tigo Pesa, Airtel Money, or card processors), and communication tools (WhatsApp Business).</li><li>Legal authorities, only if required by law.</li></ul> <p>We do not share your information with advertisers or data brokers.</p>
+<h2>Payments</h2>
+<p>Where VutaLead integrates payment options (M-Pesa, Tigo Pesa, Airtel Money, or card payments) into a client's website or system, those transactions are processed directly by the relevant mobile money operator or payment processor under their own security and privacy terms.</p> <p>VutaLead does not store your mobile money PIN, full card numbers, or banking passwords.</p>
+<h2>Data Retention</h2>
+<p>We keep client and project information for as long as needed to deliver services, maintain support history, and meet reasonable business and legal record-keeping needs. You can request deletion of your personal data at any time (see Your rights below), subject to any legal retention requirements.</p>
+<h2>Data Security</h2>
+<p>We take reasonable technical and organizational steps to protect the information we hold, including secure hosting and limited access to client data. No system is 100% secure, but we work to protect your information appropriately given the size and nature of our business.</p>
+<h2>Your Rights</h2>
+<p>Depending on applicable law, you may have the right to:</p> <ul><li>Ask what personal information we hold about you.</li><li>Ask us to correct inaccurate information.</li><li>Ask us to delete your information.</li><li>Withdraw consent to marketing communication at any time, for example by replying STOP on WhatsApp or telling us directly.</li></ul> <p>To exercise any of these rights, contact us using the details under Contact us below.</p>
+<h2>Contact Us</h2>
+<p>If you have questions about this Privacy Policy or how your information is handled:</p> <ul> <li>WhatsApp: <a href="https://wa.me/255758277637">WhatsApp</a></li> <li>Instagram: <a href="https://instagram.com/vutalead">@vutalead</a></li> <li>Email: <a href="mailto:info@vutalead.com">email</a></li> <li>Based in: Dubai, UAE, serving clients in Tanzania</li> </ul>
+<h2>Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time as our services or applicable laws change. We will update the "Last updated" date above when we do. Continued use of our website or services after changes means you accept the updated policy.</p>
+<p><a class="link" href="index.html">Back to the home page</a></p>
+</article></main>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>

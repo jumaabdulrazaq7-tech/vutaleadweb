@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms of Service: VutaLead</title>
+<meta name="description" content="The terms for projects, payments, ownership and support between VutaLead and its clients.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms of Service: VutaLead">
+<meta property="og:description" content="The terms for projects, payments, ownership and support between VutaLead and its clients.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f7f7">
+<link rel="canonical" href="https://vutalead.com/terms.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-display: swap; font-weight: 400 900;
+  src: url("assets/fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2-variations"); }
+:root {
+  --p-bg: #f5f7f7; --p-surface: #e7e9ea; --p-ink: #0a0c0f; --p-muted: #606264;
+  --p-accent: #00bcd9; --p-accent-ink: #0a0c0f; --p-action: #0a0c0f; --p-action-ink: #f5f7f7;
+  --p-inv-bg: #0a0c0f; --p-inv-surface: #17191c; --p-inv-ink: #f5f7f7; --p-inv-muted: #919395;
+  --p-inv-accent: #00bcd9; --p-inv-accent-ink: #0a0c0f; --p-inv-action: #00bcd9; --p-inv-action-ink: #0a0c0f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<!-- page CSS: only inside visuals (the logo image, the screenshot crops, the chat window) -->
+<style>
+  .nav__logo img { width: 28px; height: 28px; flex: none; }
+  .footer__brand img { width: 120px; height: auto; }
+  .hero-visual .frame__img { object-position: left top; }
+  #work .frame__img { object-position: left top; }
+  #about .frame__img { object-position: center 20%; }
+  #services .panel { --p-h: 435px; background: var(--p-surface); }
+  /* the WhatsApp agent window, at true size inside its frame */
+  .chat { min-width: 0;
+    background: var(--p-bg); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; font: 400 15px/1.45 var(--font-text); color: var(--p-ink); }
+  .chat__head { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+  .chat__head > img { width: 32px; height: 32px; border-radius: 999px; background: var(--p-ink); }
+  .chat__name { font-weight: 500; }
+  .chat__via { margin-left: auto; display: flex; align-items: center; gap: var(--s-2); color: var(--p-muted); font-size: 13px; }
+  .chat__via img { width: 18px; height: 18px; }
+  .chat__body { display: grid; gap: var(--s-3); padding: var(--s-4); }
+  .chat__msg { max-width: 84%; padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); }
+  .chat__msg--in { background: var(--p-surface); justify-self: start; }
+  .chat__msg--out { background: #d7f5fa; justify-self: end; }
+  .chat__msg time { display: block; margin-top: 2px; font-size: 13px; color: var(--p-muted); text-align: right; }
+  .chat__lead { display: flex; align-items: center; gap: var(--s-2); margin: 0 var(--s-4) var(--s-4); padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--line); border-radius: var(--r-sm); font-size: 13px; color: var(--p-muted); }
+  .chat__lead img { width: 18px; height: 18px; }
+  .work-frame { aspect-ratio: 2.75; }
+  #faq .grid + .grid { margin-top: 0; }
+  .footer__legal > span:first-child { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); }
+  .rows__value { font-variant-numeric: normal; }
+  .channels { display: flex; flex-wrap: wrap; gap: var(--s-5); align-items: center; }
+  .channels span { display: inline-flex; align-items: center; gap: var(--s-2); }
+  .channels img { width: 24px; height: 24px; }
+  .socials a { display: inline-grid; place-items: center; width: 44px; height: 44px; color: inherit; }
+  .socials svg { width: var(--icon); height: var(--icon); fill: currentColor; }
+  @media (max-width: 1023px) { .chat--second { display: none; } .work-frame { aspect-ratio: 4 / 3; } #about .frame { aspect-ratio: 2 !important; } #services .panel { --p-h: 260px; } #agents .chat { grid-column: 1 / -1; } }
+  @media (max-width: 639px) { #services .panel, #services .rows p { display: none; } #about .rows { display: none; } .channels { flex-direction: column; align-items: flex-start; } .footer__lede { display: none; } }
+</style>
+<style>.legal { max-width: 720px; padding-block: calc(var(--nav) + var(--s-9)) var(--s-9); } .legal h1 { font-size: var(--t-h2); }
+.legal h2 { font-size: var(--t-h3); margin-top: var(--s-7); } .legal p, .legal li { line-height: 1.7; } .legal ul { padding-left: var(--s-5); }</style>
+</head>
+<body>
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html"><img src="assets/img/mark.png" alt="" width="28" height="28">VutaLead</a>
+    <div class="nav__actions"><a class="btn btn--primary" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a></div>
+  </div>
+</header>
+<main id="top"><article class="wrap legal stack-4">
+<h1>Terms of Service</h1>
+<p class="muted">Last updated 3 September 2026. Draft pending legal review.</p>
+<p>These Terms govern any project, service, or engagement between VutaLead and its clients, what we deliver, how proposals and payment work, who owns what, and the law that applies.</p>
+<h2>About These Terms</h2>
+<p>These Terms of Service ("Terms") govern any project, service, or engagement between VutaLead ("VutaLead," "we," "us") and any business, school, hospital, dispensary, or individual client ("you," "the Client") that engages our services.</p> <p>By engaging VutaLead, whether by accepting a proposal, sending a deposit, or instructing us to begin work, you agree to these Terms.</p>
+<h2>Our Services</h2>
+<p>VutaLead provides technology and digital solutions, including but not limited to: website design and development, web and software applications, brand and graphic design, digital marketing, SEO, lead generation, WhatsApp automation, payment integration, and related digital systems.</p> <p>The exact scope of any project will be defined in a written proposal or quotation agreed with you before work begins.</p>
+<h2>Proposals & Quotations</h2>
+<ul><li>Prices shared on our website (for example, from TSh 800,000) are starting guides only, the final price depends on your specific requirements and will be confirmed in a written proposal.</li><li>A proposal is not a binding agreement until you confirm acceptance (in writing, via WhatsApp message, email, or signed document) and any required deposit is received.</li></ul>
+<h2>Project Process</h2>
+<p>Our standard process is: contact, discovery, proposal, deposit, build, client review, launch and support.</p> <p>We will keep you updated at each stage, primarily via WhatsApp or email.</p>
+<h2>Payment Terms</h2>
+<ul><li>Projects typically require a deposit before work begins, with the balance due on agreed milestones or before final launch and handover, specific terms will be stated in your proposal.</li><li>Payments may be made via M-Pesa, Tigo Pesa, Airtel Money, bank transfer, or card, as agreed.</li><li>Work will not be launched, handed over, or delivered in final form until payment in full is received, unless otherwise agreed in writing.</li><li>Late payment may result in paused work or delayed launch.</li></ul>
+<h2>Revisions</h2>
+<p>Each project includes a reasonable number of revision rounds, as specified in your proposal. Requests beyond the agreed scope or after project sign-off may be treated as new work and quoted separately.</p>
+<h2>Intellectual Property</h2>
+<ul><li>Upon full and final payment, ownership of the specific website, design, or system delivered transfers to you, the Client, unless otherwise agreed in writing.</li><li>VutaLead retains the right to showcase completed work (screenshots, links, and general descriptions) in our own portfolio, case studies, and marketing materials, unless you request otherwise in writing, for example, for confidential internal systems.</li><li>Any third-party tools, licenses, stock assets, or platforms used in your project (for example hosting, fonts, plugins) remain subject to their own licensing terms.</li></ul>
+<h2>Client Responsibilities</h2>
+<p>To deliver your project on time, we rely on you to:</p> <ul><li>Provide requested content, information, and feedback in a timely manner.</li><li>Respond to review requests within a reasonable time.</li><li>Provide accurate information about your business or institution.</li></ul> <p>Delays caused by late client feedback or missing content may extend the agreed timeline accordingly.</p>
+<h2>Cancellations & Refunds</h2>
+<ul><li>If you cancel a project after work has begun, the deposit is non-refundable, as it covers work already committed or completed.</li><li>Any additional payments made for work not yet delivered will be assessed case by case and refunded proportionally where reasonable.</li><li>VutaLead reserves the right to pause or end a project if payment terms are not met.</li></ul>
+<h2>Limitation of Liability</h2>
+<p>VutaLead will perform services with reasonable skill and care. However, VutaLead is not liable for:</p> <ul><li>Indirect or consequential losses (for example lost business or lost revenue) arising from use of a delivered website or system.</li><li>Downtime, errors, or issues caused by third-party services such as hosting providers, payment processors, or mobile network carriers.</li><li>Content or information provided by the Client that turns out to be inaccurate.</li></ul>
+<h2>Confidentiality</h2>
+<p>Both parties agree to keep confidential any non-public business information shared during a project, except where disclosure is required by law.</p>
+<h2>Governing Law</h2>
+<p>These Terms, and any project or engagement between VutaLead and the Client, are governed by the laws of the United Republic of Tanzania.</p> <p>Any dispute arising from these Terms or from services provided by VutaLead shall first be addressed through good-faith negotiation between the parties, and if unresolved, shall be subject to the exclusive jurisdiction of the courts of Tanzania.</p>
+<h2>Contact Us</h2>
+<p>Questions about these Terms:</p> <ul> <li>WhatsApp: <a href="https://wa.me/255758277637">WhatsApp</a></li> <li>Instagram: <a href="https://instagram.com/vutalead">@vutalead</a></li> <li>Email: <a href="mailto:info@vutalead.com">email</a></li> </ul>
+<h2>Changes to These Terms</h2>
+<p>We may update these Terms from time to time. The version in effect at the time you engage our services, when you confirm a proposal or make a deposit, is the version that applies to that project.</p>
+<p><a class="link" href="index.html">Back to the home page</a></p>
+</article></main>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>

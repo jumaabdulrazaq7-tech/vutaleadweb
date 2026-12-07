@@ -1,22 +1,272 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VutaLead: websites, apps and AI agents for Tanzanian businesses</title>
+<meta name="description" content="A Dubai-based studio that designs bilingual sites, builds cargo, school and clinic systems, and sets up WhatsApp agents for companies in Tanzania.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VutaLead: websites, apps and AI agents for Tanzanian businesses">
+<meta property="og:description" content="Bilingual sites, cargo, school and clinic systems, and WhatsApp agents, built from Dubai for companies in Tanzania.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f7f7">
+<link rel="canonical" href="https://vutalead.com/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-display: swap; font-weight: 400 900;
+  src: url("assets/fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2-variations"); }
+:root {
+  --p-bg: #f5f7f7; --p-surface: #e7e9ea; --p-ink: #0a0c0f; --p-muted: #606264;
+  --p-accent: #00bcd9; --p-accent-ink: #0a0c0f; --p-action: #0a0c0f; --p-action-ink: #f5f7f7;
+  --p-inv-bg: #0a0c0f; --p-inv-surface: #17191c; --p-inv-ink: #f5f7f7; --p-inv-muted: #919395;
+  --p-inv-accent: #00bcd9; --p-inv-accent-ink: #0a0c0f; --p-inv-action: #00bcd9; --p-inv-action-ink: #0a0c0f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<!-- page CSS: only inside visuals (the logo image, the screenshot crops, the chat window) -->
+<style>
+  .nav__logo img { width: 28px; height: 28px; flex: none; }
+  .footer__brand img { width: 120px; height: auto; }
+  .hero-visual .frame__img { object-position: left top; }
+  #work .frame__img { object-position: left top; }
+  #about .frame__img { object-position: center 20%; }
+  #services .panel { --p-h: 435px; background: var(--p-surface); }
+  /* the WhatsApp agent window, at true size inside its frame */
+  .chat { min-width: 0;
+    background: var(--p-bg); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; font: 400 15px/1.45 var(--font-text); color: var(--p-ink); }
+  .chat__head { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+  .chat__head > img { width: 32px; height: 32px; border-radius: 999px; background: var(--p-ink); }
+  .chat__name { font-weight: 500; }
+  .chat__via { margin-left: auto; display: flex; align-items: center; gap: var(--s-2); color: var(--p-muted); font-size: 13px; }
+  .chat__via img { width: 18px; height: 18px; }
+  .chat__body { display: grid; gap: var(--s-3); padding: var(--s-4); }
+  .chat__msg { max-width: 84%; padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); }
+  .chat__msg--in { background: var(--p-surface); justify-self: start; }
+  .chat__msg--out { background: #d7f5fa; justify-self: end; }
+  .chat__msg time { display: block; margin-top: 2px; font-size: 13px; color: var(--p-muted); text-align: right; }
+  .chat__lead { display: flex; align-items: center; gap: var(--s-2); margin: 0 var(--s-4) var(--s-4); padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--line); border-radius: var(--r-sm); font-size: 13px; color: var(--p-muted); }
+  .chat__lead img { width: 18px; height: 18px; }
+  .work-frame { aspect-ratio: 2.75; }
+  #faq .grid + .grid { margin-top: 0; }
+  .footer__legal > span:first-child { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); }
+  .rows__value { font-variant-numeric: normal; }
+  .channels { display: flex; flex-wrap: wrap; gap: var(--s-5); align-items: center; }
+  .channels span { display: inline-flex; align-items: center; gap: var(--s-2); }
+  .channels img { width: 24px; height: 24px; }
+  .socials a { display: inline-grid; place-items: center; width: 44px; height: 44px; color: inherit; }
+  .socials svg { width: var(--icon); height: var(--icon); fill: currentColor; }
+  @media (max-width: 1023px) { .chat--second { display: none; } .work-frame { aspect-ratio: 4 / 3; } #about .frame { aspect-ratio: 2 !important; } #services .panel { --p-h: 260px; } #agents .chat { grid-column: 1 / -1; } }
+  @media (max-width: 639px) { #services .panel, #services .rows p { display: none; } #about .rows { display: none; } .channels { flex-direction: column; align-items: flex-start; } .footer__lede { display: none; } }
+</style>
+</head>
+<body>
+<!-- type: service (site-kind other)
+     deal: hero split, nav nav-centre, close close-type, footer footer-dark, rhythm surface-pairs, buttons block,
+           mark: the client's own icon (logo) in place of the dealt dots; palette: the client's colours (start.mjs brand),
+           type schibsted; grounds none; effect none
+     moments: none (the kit's moments folder is not installed in this copy of the skill)
+     plan: hero 1 / work 1 / services with prices 1 (2 on a phone) / agents 1 (surface) / about 1 / faq 1 / closing 1 -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><img src="assets/img/mark.png" alt="" width="28" height="28">VutaLead</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="#services">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#agents">Agents</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Developer Portfolio Website Design (Community)</title>
-      <meta name="description" content="Showcase your skills and projects with a modern, responsive developer portfolio that highlights your experience and personal brand effectively." />
-      <meta name="robots" content="noindex, nofollow" />
-      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
-    </head>
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero-split">
+        <div class="hero-copy span-6">
+          <h1 id="hero-h">Websites, apps and AI agents for Tanzanian businesses</h1>
+          <p class="t-lead">We design the site, build the system behind it and set up the WhatsApp agent that answers your customers. Business websites start at TSh 800,000.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#work">See our work</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Languages</dt><dd>English and Swahili</dd></div>
+            <div><dt>Payments</dt><dd>M-Pesa, Tigo Pesa, Airtel Money</dd></div>
+            <div><dt>Based in</dt><dd>Dubai, building for Tanzania</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual frame frame--photo span-6 start-7">
+          <img class="frame__img" src="assets/img/work-tcast-nasya.webp" srcset="assets/img/work-tcast-nasya-700.webp 700w, assets/img/work-tcast-nasya.webp 1200w" sizes="(max-width: 639px) 342px, 628px" width="1200" height="1150" alt="Home pages VutaLead built for TCAST Cargo and Nasya Cargo" fetchpriority="high" data-source="client" data-subject="client websites">
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <body>
-      
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-      
-    </body>
-  </html>
-  
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h">Websites for cargo and trade companies</h2>
+        <p>Hopex Express Cargo, TCAST Cargo, Nasya Cargo, Twiga Star Cargo, Kitomanga Logistics and G4 Electronics run on sites we built.</p>
+      </div>
+      <a class="frame frame--photo work-frame m-zoom" href="https://hopexgroup.co.tz" target="_blank" rel="noopener" aria-label="Open the Hopex Express Cargo site">
+        <img class="frame__img" src="assets/img/work-hopex.webp" srcset="assets/img/work-hopex-700.webp 700w, assets/img/work-hopex.webp 1200w" sizes="(max-width: 639px) 342px, 1280px" width="1200" height="564" alt="The Hopex Express Cargo home page" loading="lazy" data-source="client" data-subject="client website">
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-h">What we build, and prices</h2>
+        <p>Starting prices; the written proposal sets the final one after a discovery call.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <ul class="rows">
+            <li><span class="rows__name">Business website and online sales</span><p>Bilingual site, WhatsApp ordering, mobile money</p><span class="rows__value">from TSh 800,000</span></li>
+            <li><span class="rows__name">School website and student system</span><p>Student portal, fee tracking, SMS reminders for parents</p><span class="rows__value">from TSh 1,200,000</span></li>
+            <li><span class="rows__name">Clinic website and booking system</span><p>Appointment booking, WhatsApp reminders, staff schedules</p><span class="rows__value">from TSh 1,500,000</span></li>
+            <li><span class="rows__name">Cargo system or mobile app</span><p>Tracking, invoices and a customer app on the same data</p><span class="rows__value">Price on request</span></li>
+            <li><span class="rows__name">AI agent</span><p>Replies on WhatsApp, Instagram and Messenger</p><span class="rows__value">Price on request</span></li>
+          </ul>
+        </div>
+        <div class="panel span-6 start-7">
+          <div class="dg" data-diagram><script type="application/json">{"layout":"hub","motion":{"pulse":"none"},"alt":"A VutaLead system connects WhatsApp, Instagram, Messenger, Google Sheets, n8n and Supabase.","center":{"label":"Your system","icon":"assets/img/mark.png"},"spokes":[{"label":"WhatsApp","icon":"whatsapp"},{"label":"Instagram","icon":"instagram"},{"label":"Messenger","icon":"messenger"},{"label":"Google Sheets","icon":"google-sheets"},{"label":"n8n","icon":"n8n"},{"label":"Supabase","icon":"supabase"}]}</script></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="agents" aria-labelledby="agents-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="agents-h">AI agents that answer on WhatsApp</h2>
+        <p>The agent replies in Swahili or English, recommends the right service and saves each lead to Google Sheets. For cargo companies it also answers shipment and invoice questions.</p>
+      </div>
+      <div class="grid chats" role="img" aria-label="Two conversations: a customer asks in Swahili on WhatsApp where a shipment from Dubai is, and a school asks on Instagram what a website costs; the agent answers both and saves the lead">
+        <div class="chat span-6" aria-hidden="true">
+          <div class="chat__head"><img loading="lazy" src="assets/img/mark.png" alt="" width="32" height="32"><span class="chat__name">Cargo assistant</span><span class="chat__via"><img loading="lazy" src="assets/icons/whatsapp.svg" alt="" width="18" height="18">WhatsApp</span></div>
+          <div class="chat__body">
+            <p class="chat__msg chat__msg--in">Habari, mzigo wangu kutoka Dubai umefika wapi? Namba TC-4471.<time>09:12</time></p>
+            <p class="chat__msg chat__msg--out">Mzigo TC-4471 umefika Dar es Salaam na uko forodha. Tutakupigia ukiwa tayari kuchukuliwa.<time>09:12</time></p>
+          </div>
+        </div>
+        <div class="chat chat--second span-6" aria-hidden="true">
+          <div class="chat__head"><img loading="lazy" src="assets/img/mark.png" alt="" width="32" height="32"><span class="chat__name">VutaLead assistant</span><span class="chat__via"><img loading="lazy" src="assets/icons/instagram.svg" alt="" width="18" height="18">Instagram</span></div>
+          <div class="chat__body">
+            <p class="chat__msg chat__msg--in">Hi, what does a website for our school cost?<time>14:40</time></p>
+            <p class="chat__msg chat__msg--out">A school website with a student portal starts at TSh 1,200,000. Can I take your school name and a number for a call?<time>14:40</time></p>
+          </div>
+          <div class="chat__lead"><img loading="lazy" src="assets/icons/google-sheets.svg" alt="" width="18" height="18">Lead saved to Google Sheets</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-6 stack-5">
+          <h2 id="about-h">About the founder, Abdulrazaq Juma</h2>
+          <p>Abdulrazaq started VutaLead to bring international-standard websites and systems to businesses in Tanzania. He works from Dubai, close to the cargo and trade routes many of our clients run.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Education</span><span class="rows__value">Computer science, University of the People</span></li>
+            <li><span class="rows__name">Building since</span><span class="rows__value">2022</span></li>
+            <li><span class="rows__name">Clients in</span><span class="rows__value">Tanzania and the UAE</span></li>
+          </ul>
+        </div>
+        <div class="frame frame--photo span-6 start-7" style="aspect-ratio: 1">
+          <img class="frame__img" src="assets/img/founder.webp" width="700" height="700" alt="Abdulrazaq Juma, founder of VutaLead" loading="lazy" data-source="client" data-subject="founder">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2m" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="faq-h">Questions</h2>
+          <p>Ask anything else on WhatsApp, Instagram or by email.</p>
+          <div class="channels">
+            <span><img loading="lazy" src="assets/icons/whatsapp.svg" alt="" width="24" height="24">WhatsApp</span>
+            <span><img loading="lazy" src="assets/icons/instagram.svg" alt="" width="24" height="24">Instagram</span>
+            <span><img loading="lazy" src="assets/icons/messenger.svg" alt="" width="24" height="24">Messenger</span>
+          </div>
+          <a class="link" href="mailto:info@vutalead.com">Email us</a>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>How does a website project start?</h3><p>With a WhatsApp message. We agree the scope on a discovery call, send a written proposal and start after the deposit.</p></div>
+          <div class="faq__item"><h3>Is the website in English and Swahili?</h3><p>Yes. Every site we build is bilingual and made for phones first.</p></div>
+        </div>
+      </div>
+      <div class="grid grid--top">
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Can my customers pay with M-Pesa?</h3><p>Yes. We connect M-Pesa, Tigo Pesa, Airtel Money or card payments to your site or system.</p></div>
+          <div class="faq__item"><h3>Who owns the website when it is done?</h3><p>You do, once the final payment is in. We may show it in our portfolio unless you ask us not to.</p></div>
+          <div class="faq__item"><h3>What support comes after launch?</h3><p>Support is the last step of every project. Changes beyond the agreed scope are quoted as new work.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Tell us what you want to build</h2>
+        <p>Send a WhatsApp message with the project in a few lines. Business websites start at TSh 800,000.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4 footer__brand">
+          <a href="#top" aria-label="VutaLead, back to top"><img loading="lazy" src="assets/img/logo-on-dark.png" alt="VutaLead Digital Agency" width="120" height="120"></a>
+          <p class="footer__lede">Websites, web apps, mobile apps and AI agents for businesses in Tanzania.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">What we build</a></li><li><a href="#agents">AI agents</a></li><li><a href="#services">Prices</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#faq">Questions</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:info@vutalead.com">Email</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span><span>&copy; 2026 VutaLead</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>Product names and logos are trademarks of their owners</span></span>
+        <div class="socials"><a href="https://wa.me/255758277637" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a href="https://instagram.com/vutalead" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+</body>
+</html>
