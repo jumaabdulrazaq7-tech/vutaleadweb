@@ -2,6 +2,8 @@ import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "rea
 import { Link, NavLink, Outlet, useLocation } from "react-router";
 import { motion, AnimatePresence, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { ArrowRight, ArrowUpRight, Check, Menu, X, Mail, Plus, Building2, GraduationCap, Hospital } from "lucide-react";
+import { Desk } from "./desk";
+import { AgentFlow } from "./agents";
 import { Tilt, Magnetic, Label, CountUp, Reveal, Wordmark, Roll, HingeWords, Coin } from "./fx";
 import brandLogo from "../imports/logo-icon.png";
 import founder from "../imports/founder.jpg";
@@ -235,18 +237,18 @@ function Hero() {
     <section className="relative min-h-[100svh] flex flex-col pt-[84px] overflow-hidden" data-enter>
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_70%_40%,rgba(20,198,222,.10),transparent_70%)]" />
-        <div className="absolute right-[-18vw] lg:right-[-6vw] top-[4%] w-[min(96vw,880px)] aspect-square opacity-90"><Suspense fallback={null}><CorridorGlobe /></Suspense></div>
+        <div className="absolute right-[-18vw] lg:right-[-6vw] top-[4%] w-[min(96vw,880px)] aspect-square opacity-90 pointer-events-auto"><Suspense fallback={null}><CorridorGlobe /></Suspense></div>
         <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--bg)_18%,transparent_62%)] lg:bg-[linear-gradient(90deg,var(--bg)_8%,transparent_55%)]" />
       </div>
 
-      <div className="wrap relative flex-1 flex flex-col justify-center py-14">
+      <div className="wrap relative flex-1 flex flex-col justify-center py-14 pointer-events-none">
         <p className="label enter" style={{ animationDelay: "60ms" }}>// VutaLead — technology & digital partner, Dubai ⇄ Tanzania</p>
         <h1 className="h-display enter" style={{ animationDelay: "140ms", fontSize: "clamp(46px,7.6vw,110px)" }}>
           We build the tech.<br /><span className="h-outline">You lead the growth.</span>
         </h1>
         <div className="enter mt-10 flex flex-col md:flex-row md:items-end gap-8 md:gap-14" style={{ animationDelay: "320ms" }}>
           <p className="lede max-w-[44ch]">Websites, systems and WhatsApp automation for businesses, schools and hospitals across Tanzania. Bilingual, mobile-first, and live on real domains.</p>
-          <div className="flex flex-wrap gap-3 shrink-0">
+          <div className="flex flex-wrap gap-3 shrink-0 pointer-events-auto">
             <Btn href={wa}>Start a project</Btn>
             <Btn to="/work" ghost>See the work</Btn>
           </div>
@@ -430,28 +432,35 @@ function ServicesSection() {
 function Stack() {
   return (
     <section className="sec pt-0">
-      <div className="wrap grid lg:grid-cols-2 gap-14 items-center">
-        <Tilt max={6}>
-          <div className="frame">
-            <div className="frame-bar"><i /><i /><i /><span className="ml-2 mono text-[11px] text-[var(--dim)]">vutalead / stack.ts</span></div>
-            <pre className="z-pop mono text-[13px] leading-[1.9] rounded-xl bg-[#0d1013] p-6 overflow-hidden text-[#9aa3af]">
-{`export const stack = {
-  `}<span className="text-[var(--accent)]">web</span>{`:      ["React", "Next.js", "Tailwind"],
-  `}<span className="text-[var(--accent)]">data</span>{`:     ["Supabase", "Postgres"],
-  `}<span className="text-[var(--accent)]">hosting</span>{`:  ["Vercel"],
-  `}<span className="text-[var(--accent)]">agents</span>{`:   ["n8n", "WhatsApp Cloud API"],
-  `}<span className="text-[var(--accent)]">growth</span>{`:   ["Google Ads", "Meta Ads"],
-  `}<span className="text-[var(--accent)]">languages</span>{`: ["sw", "en"],
-};`}
-            </pre>
-          </div>
-        </Tilt>
+      <div className="wrap grid lg:grid-cols-[1.15fr_0.85fr] gap-14 lg:gap-20 items-center">
+        <Desk />
         <div>
           <Label>stack</Label>
           <h2 className="h-sec">Proven tools, chosen on purpose.</h2>
           <p className="lede mt-6 max-w-[46ch]">We pick the stack for your team, not for our CV: typed code, fast hosting, and systems the next developer can pick up without a manual.</p>
           <div className="mt-8 flex flex-wrap gap-2.5">{stack.map((s) => <span key={s} className="chip">{s}</span>)}</div>
         </div>
+      </div>
+    </section>
+  );
+}
+
+function Agents() {
+  return (
+    <section className="sec">
+      <div className="wrap">
+        <div className="grid lg:grid-cols-[1fr_0.9fr] gap-10 items-end mb-14 md:mb-16">
+          <div>
+            <Label>ai agents</Label>
+            <h2 className="h-sec max-w-[13ch]">Agents that answer while you sleep.</h2>
+          </div>
+          <div>
+            <p className="lede">We build AI sales agents on n8n that talk to your customers on WhatsApp, Instagram and Facebook, in Swahili or English. They answer questions, recommend the right service, save every lead and hand the hot ones to your team.</p>
+            <div className="mt-6 flex flex-wrap gap-2.5">{["Replies in Swahili & English", "Saves every lead", "Hands off to a human"].map((x) => <span key={x} className="chip">{x}</span>)}</div>
+          </div>
+        </div>
+        <AgentFlow />
+        <div className="mt-10"><Btn href={wa}>Get an agent for your business</Btn></div>
       </div>
     </section>
   );
@@ -595,6 +604,7 @@ export function Home() {
       <SelectedWork />
       <CaseStudy />
       <ServicesSection />
+      <Agents />
       <Stack />
       <Process />
       <WhoAmI />
@@ -636,6 +646,7 @@ export function Services() {
         <PageHead label="services" title={<>Idea to<br /><span className="h-outline">operations.</span></>} lede="A practical digital partner: we build it, make it look right, bring customers to it and automate the busywork." />
         <ServiceRows />
       </Page>
+      <Agents />
       <Process />
       <Stack />
     </>
