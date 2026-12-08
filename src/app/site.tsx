@@ -2,8 +2,8 @@ import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "rea
 import { Link, NavLink, Outlet, useLocation } from "react-router";
 import { motion, AnimatePresence, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { ArrowRight, ArrowUpRight, Check, Menu, X, Mail, Plus, Building2, GraduationCap, Hospital } from "lucide-react";
-import { Tilt, Magnetic, Label, CountUp, Reveal, Wordmark } from "./fx";
-import brandLogo from "../imports/20260210_201349_0000-1.png";
+import { Tilt, Magnetic, Label, CountUp, Reveal, Wordmark, Roll, HingeWords, Coin } from "./fx";
+import brandLogo from "../imports/logo-icon.png";
 import founder from "../imports/founder.jpg";
 import hopex from "../imports/work-hopex.jpg";
 import nasya from "../imports/work-nasya.jpg";
@@ -16,6 +16,18 @@ const CorridorGlobe = lazy(() => import("./globe"));
 export const wa = "https://wa.me/255758277637?text=Hello%20VutaLead%2C%20I%27d%20like%20to%20start%20a%20project.";
 const phone = "+255 758 277 637";
 const email = "info@vutalead.com";
+const instagram = "https://instagram.com/vutalead";
+const facebook = "https://facebook.com/vutalead";
+
+function IgIcon({ s = 20 }: { s?: number }) {
+  return <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>;
+}
+function FbIcon({ s = 20 }: { s?: number }) {
+  return <svg width={s} height={s} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V10.5H7.9v3h2.6V21h3z" /></svg>;
+}
+function WaIcon({ s = 20 }: { s?: number }) {
+  return <svg width={s} height={s} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.03 1.02-1.03 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z" /></svg>;
+}
 
 const navLinks = [
   { to: "/work", label: "Work" },
@@ -120,14 +132,14 @@ export function Layout() {
     <div className="min-h-screen bg-[var(--bg)] text-[var(--ink)] overflow-x-clip">
       <a href="#main" className="skip btn btn-solid">Skip to content</a>
       <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${scrolled || open ? "bg-[rgba(10,12,15,.82)] backdrop-blur-xl border-b border-[var(--line)]" : "border-b border-transparent"}`}>
-        <nav className="wrap h-[76px] flex items-center justify-between gap-6">
-          <Link to="/" aria-label="VutaLead home" className="flex items-center gap-2.5 shrink-0">
-            <img src={brandLogo} alt="" className="h-11 w-11 object-contain" />
-            <span className="text-[19px] font-semibold tracking-tight">vuta<span className="text-[var(--accent)]">.</span>lead</span>
+        <nav className="wrap h-[84px] flex items-center justify-between gap-6">
+          <Link to="/" aria-label="VutaLead home" className="logo-3d roll-host flex items-center gap-3 shrink-0">
+            <img src={brandLogo} alt="" className="h-11 w-11 md:h-[52px] md:w-[52px] object-contain" />
+            <span className="text-[21px] md:text-[23px] font-semibold tracking-tight"><Roll>vuta.lead</Roll></span>
           </Link>
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-8 nav-3d">
             {navLinks.map(({ to, label }) => (
-              <NavLink key={to} to={to} className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>{label}</NavLink>
+              <NavLink key={to} to={to} className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}><Roll>{label}</Roll></NavLink>
             ))}
           </div>
           <span className="hidden lg:block"><a href={wa} target="_blank" rel="noreferrer" className="pill hover:border-[var(--accent)] transition-colors">
@@ -139,7 +151,7 @@ export function Layout() {
         </nav>
         <AnimatePresence>
           {open && (
-            <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.22, ease: [0.23, 1, 0.32, 1] }} className="lg:hidden wrap pb-8 h-[calc(100dvh-76px)] flex flex-col">
+            <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.22, ease: [0.23, 1, 0.32, 1] }} className="lg:hidden wrap pb-8 h-[calc(100dvh-84px)] flex flex-col">
               {[{ to: "/", label: "Home" }, ...navLinks].map(({ to, label }, i) => (
                 <motion.div key={to} initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.04 * i, duration: 0.3 }}>
                   <Link to={to} className="flex items-center justify-between border-b border-[var(--line)] py-5 text-3xl font-semibold tracking-tight">
@@ -160,18 +172,23 @@ export function Layout() {
           <div className="grid lg:grid-cols-[1.2fr_1fr] gap-14">
             <div>
               <Label>booking projects for 2027</Label>
-              <h2 className="h-sec">Got a system<br />to build?</h2>
+              <h2 className="h-sec"><HingeWords text={"Got a system\nto build?"} /></h2>
               <div className="mt-10 flex flex-wrap items-center gap-6">
                 <Btn href={wa}>Start on WhatsApp</Btn>
                 <a href={`mailto:${email}`} className="link-u">{email}</a>
               </div>
+              <div className="mt-10 flex items-center gap-3">
+                <Coin href={wa} label="WhatsApp"><WaIcon /></Coin>
+                <Coin href={instagram} label="Instagram"><IgIcon /></Coin>
+                <Coin href={facebook} label="Facebook"><FbIcon /></Coin>
+              </div>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 text-[15px]">
               <FootCol title="Pages" items={navLinks.map((n) => [n.label, n.to])} />
-              <FootCol title="Elsewhere" items={[["WhatsApp", wa], ["Instagram", "https://instagram.com/vutalead"], ["Email", `mailto:${email}`]]} />
+              <FootCol title="Elsewhere" items={[["WhatsApp", wa], ["Instagram", instagram], ["Facebook", facebook], ["Email", `mailto:${email}`]]} />
               <div>
                 <p className="mono text-[12px] text-[var(--accent)] mb-5">Studio</p>
-                <ul className="space-y-3 text-[#c7ccd3]"><li>Dubai, UAE</li><li>Serving Tanzania</li><li>{phone}</li></ul>
+                <ul className="space-y-3 text-[#c7ccd3]"><li>Dubai, UAE</li><li>Serving Tanzania</li><li><a href="tel:+255758277637" className="foot-link"><Roll>{phone}</Roll></a></li></ul>
               </div>
             </div>
           </div>
@@ -193,7 +210,7 @@ function FootCol({ title, items }: { title: string; items: string[][] }) {
       <ul className="space-y-3">
         {items.map(([l, h]) => (
           <li key={l}>
-            {h.startsWith("/") ? <Link to={h} className="text-[#c7ccd3] hover:text-[var(--ink)] transition-colors">{l}</Link> : <a href={h} target="_blank" rel="noreferrer" className="text-[#c7ccd3] hover:text-[var(--ink)] transition-colors">{l}</a>}
+            {h.startsWith("/") ? <Link to={h} className="foot-link"><ArrowRight size={14} /><Roll>{l}</Roll></Link> : <a href={h} target="_blank" rel="noreferrer" className="foot-link"><ArrowUpRight size={14} /><Roll>{l}</Roll></a>}
           </li>
         ))}
       </ul>
@@ -215,7 +232,7 @@ function Hero() {
   const p = projects[cur];
 
   return (
-    <section className="relative min-h-[100svh] flex flex-col pt-[76px] overflow-hidden" data-enter>
+    <section className="relative min-h-[100svh] flex flex-col pt-[84px] overflow-hidden" data-enter>
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_70%_40%,rgba(20,198,222,.10),transparent_70%)]" />
         <div className="absolute right-[-18vw] lg:right-[-6vw] top-[4%] w-[min(96vw,880px)] aspect-square opacity-90"><Suspense fallback={null}><CorridorGlobe /></Suspense></div>
@@ -447,15 +464,27 @@ function Process() {
     <section className="sec sec-alt">
       <div className="wrap" ref={ref}>
         <Head label="how we work" title="From first message to live site." />
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10">
           {steps.map((s, i) => (
-            <div key={s.n}>
-              <div className="step-line"><StepFill p={scrollYProgress} i={i} /></div>
-              <p className="mt-8 text-[clamp(56px,6vw,80px)] font-semibold tracking-[-0.05em] leading-none text-[var(--accent)]">{s.n}</p>
-              <h3 className="mt-5 text-2xl font-semibold">{s.t}</h3>
-              <p className="mt-3 text-[var(--muted)] leading-relaxed">{s.d}</p>
-              <p className="mono text-[12px] text-[var(--dim)] mt-5">{s.w}</p>
-            </div>
+            <Tilt key={s.n} max={10} style={{ height: "100%" }} className="h-full">
+              <div className="step-card">
+                <div className="step-line"><StepFill p={scrollYProgress} i={i} /></div>
+                <div style={{ perspective: 600 }} className="mt-8">
+                  <motion.p
+                    className="step-num text-[clamp(56px,6vw,80px)] font-semibold tracking-[-0.05em] leading-none text-[var(--accent)]"
+                    initial={{ rotateX: -90, opacity: 0 }}
+                    whileInView={{ rotateX: 0, opacity: 1 }}
+                    viewport={{ once: true, margin: "-10% 0px" }}
+                    transition={{ duration: 0.9, delay: i * 0.12, ease: [0.23, 1, 0.32, 1] }}
+                  >{s.n}</motion.p>
+                </div>
+                <div className="step-text">
+                  <h3 className="mt-5 text-2xl font-semibold">{s.t}</h3>
+                  <p className="mt-3 text-[var(--muted)] leading-relaxed">{s.d}</p>
+                  <p className="mono text-[12px] text-[var(--dim)] mt-5">{s.w}</p>
+                </div>
+              </div>
+            </Tilt>
           ))}
         </div>
       </div>

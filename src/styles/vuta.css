@@ -169,3 +169,60 @@ body { background: var(--bg); color: var(--ink); font-family: var(--display); -w
 .skip:focus { top: 12px; }
 h1, h2, h3, .h-display, .h-sec { font-family: var(--display); }
 .persp { perspective: 1400px; }
+
+/* ── Roll (3D cube text) ── */
+.roll { display: inline-block; perspective: 400px; vertical-align: top; }
+.roll-in { position: relative; display: inline-block; transform-style: preserve-3d; transition: transform 520ms var(--ease-out); transform-origin: 50% 50% -0.55em; }
+.roll-face { display: block; backface-visibility: hidden; }
+.roll-back { position: absolute; inset: 0; color: var(--accent); transform: rotateX(-90deg); transform-origin: 50% 50% -0.55em; }
+@media (hover: hover) and (pointer: fine) {
+  a:hover > .roll .roll-in, .roll:hover .roll-in, .roll-host:hover .roll-in { transform: rotateX(90deg); }
+}
+.nav-link .roll-back { color: var(--ink); text-shadow: 0 0 18px rgba(20,198,222,.55); }
+.nav-link.active .roll-back { color: var(--accent); }
+
+/* nav link lifts toward you */
+.nav-3d { perspective: 500px; }
+.nav-3d .nav-link { display: inline-block; transition: transform 380ms var(--ease-out), color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .nav-3d .nav-link:hover { transform: translateZ(18px) translateY(-1px); } }
+
+/* ── Logo: spins on its Y axis on hover ── */
+.logo-3d { perspective: 600px; }
+.logo-3d img { transition: transform 900ms var(--ease-out), filter 300ms ease; transform-style: preserve-3d; }
+@media (hover: hover) and (pointer: fine) {
+  .logo-3d:hover img { transform: rotateY(360deg) scale(1.06); filter: drop-shadow(0 0 14px rgba(20,198,222,.55)); }
+}
+
+/* ── Hinge heading ── */
+.hinge-word { display: inline-block; perspective: 700px; }
+
+/* ── Coin (social) ── */
+.coin { display: inline-grid; width: 52px; height: 52px; perspective: 500px; }
+.coin-in { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 650ms var(--ease-out); }
+.coin-face { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: #d3d8de; backface-visibility: hidden; }
+.coin-back { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); transform: rotateY(180deg); box-shadow: 0 10px 30px -10px rgba(20,198,222,.7); }
+@media (hover: hover) and (pointer: fine) { .coin:hover .coin-in { transform: rotateY(180deg) translateZ(6px); } }
+.coin:active .coin-in { transform: rotateY(180deg) scale(.94); }
+
+/* ── Footer links: slide + 3D roll ── */
+.foot-link { display: inline-flex; align-items: center; gap: 8px; color: #c7ccd3; transition: transform 300ms var(--ease-out); }
+.foot-link svg { opacity: 0; transform: translateX(-6px); transition: opacity 200ms ease, transform 300ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .foot-link:hover { transform: translateX(4px); } .foot-link:hover svg { opacity: 1; transform: none; } }
+
+/* ── Steps: 3D cards ── */
+.step-card { position: relative; height: 100%; padding: 26px 24px 28px; border-radius: 20px; border: 1px solid transparent; transform-style: preserve-3d; transition: background 300ms ease, border-color 300ms ease; }
+.tilt.is-on .step-card { background: var(--panel); border-color: var(--line); }
+.step-num { display: inline-block; transform-origin: 50% 100%; transition: transform 500ms var(--ease-out), text-shadow 300ms ease; }
+.tilt.is-on .step-num { transform: translateZ(60px); text-shadow: 0 18px 40px rgba(20,198,222,.45); }
+.tilt.is-on .step-text { transform: translateZ(24px); }
+.step-text { transition: transform 500ms var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  .roll-in, .coin-in, .logo-3d img, .step-num, .step-text { transition: none; }
+}
+
+/* fixes */
+.foot-link { position: relative; }
+.foot-link svg { position: absolute; left: -20px; top: 50%; margin-top: -7px; }
+.nav-link .roll-back { color: var(--accent); }
+

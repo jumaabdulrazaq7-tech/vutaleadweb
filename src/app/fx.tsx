@@ -152,3 +152,63 @@ export function Wordmark({ text }: { text: string }) {
     </p>
   );
 }
+
+/* ─── Roll: text turns like a 3D cube on hover, revealing an accent copy ─── */
+
+export function Roll({ children }: { children: string }) {
+  return (
+    <span className="roll" aria-label={children}>
+      <span className="roll-in" aria-hidden="true">
+        <span className="roll-face">{children}</span>
+        <span className="roll-face roll-back">{children}</span>
+      </span>
+    </span>
+  );
+}
+
+/* ─── Words that swing up from a 3D hinge as the heading enters view ─── */
+
+export function HingeWords({ text, className = "" }: { text: string; className?: string }) {
+  const reduce = useReducedMotion();
+  const lines = text.split("\n");
+  let k = 0;
+  return (
+    <span className={`hinge ${className}`} aria-label={text.replace("\n", " ")}>
+      {lines.map((line, li) => (
+        <span key={li} className="block" aria-hidden="true">
+          {line.split(" ").map((w, wi) => {
+            const d = k++ * 0.07;
+            return (
+              <span key={wi} className="hinge-word">
+                <motion.span
+                  className="inline-block"
+                  initial={reduce ? { opacity: 0 } : { rotateX: -95, y: "0.35em", opacity: 0 }}
+                  whileInView={{ rotateX: 0, y: 0, opacity: 1 }}
+                  viewport={{ once: true, margin: "-10% 0px" }}
+                  transition={{ duration: 0.9, delay: d, ease: [0.23, 1, 0.32, 1] }}
+                  style={{ transformOrigin: "50% 100%" }}
+                >
+                  {w}
+                </motion.span>
+                {wi < line.split(" ").length - 1 ? " " : ""}
+              </span>
+            );
+          })}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+/* ─── Social coin: flips 180° in 3D on hover to show the accent side ─── */
+
+export function Coin({ href, label, children }: { href: string; label: string; children: ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer" aria-label={label} className="coin">
+      <span className="coin-in">
+        <span className="coin-face">{children}</span>
+        <span className="coin-face coin-back">{children}</span>
+      </span>
+    </a>
+  );
+}
