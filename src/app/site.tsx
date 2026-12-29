@@ -72,7 +72,7 @@ const faqs = [
   { q: "Is the price fixed?", a: "Each package has a starting price. Your final price depends on scope, and you get it in writing before any work begins." },
   { q: "Can my site be in Swahili and English?", a: "Yes. Every site we build is bilingual by default and designed mobile-first, for the people who will actually use it." },
   { q: "Can you connect WhatsApp and payments?", a: "Yes. WhatsApp chatbots, payment gateway integration, SMS reminders and a simple CRM are part of our Automate service." },
-  { q: "Where are you based?", a: "VutaLead is run from Dubai and works with businesses, schools and health providers across Tanzania and East Africa." },
+  { q: "Where are you based?", a: "VutaLead is based in Makumbusho, Kinondoni, Dar es Salaam, and works with businesses, schools and health providers across Tanzania and East Africa." },
   { q: "How do we start?", a: "Send a message on WhatsApp. No long forms: we reply, ask a few questions and send you a clear next step." },
 ];
 
@@ -190,13 +190,13 @@ export function Layout() {
               <FootCol title="Elsewhere" items={[["WhatsApp", wa], ["Instagram", instagram], ["Facebook", facebook], ["Email", `mailto:${email}`]]} />
               <div>
                 <p className="mono text-[12px] text-[var(--accent)] mb-5">Studio</p>
-                <ul className="space-y-3 text-[#c7ccd3]"><li>Dubai, UAE</li><li>Serving Tanzania</li><li><a href="tel:+255758277637" className="foot-link"><Roll>{phone}</Roll></a></li></ul>
+                <ul className="space-y-3 text-[#c7ccd3]"><li>Makumbusho, Kinondoni</li><li>Dar es Salaam, Tanzania</li><li><a href="tel:+255758277637" className="foot-link"><Roll>{phone}</Roll></a></li></ul>
               </div>
             </div>
           </div>
           <div className="mt-[clamp(70px,9vw,120px)]"><Wordmark text="vutalead" /></div>
           <div className="mt-10 flex flex-col sm:flex-row justify-between gap-4 mono text-[12px] text-[var(--dim)]">
-            <p>© 2026 VutaLead Digital Agency. Built in Dubai for Tanzania.</p>
+            <p>© 2026 VutaLead Digital Agency. Built in Dar es Salaam for Tanzania.</p>
             <p className="flex gap-5"><Link to="/privacy" className="hover:text-[var(--ink)] transition-colors">Privacy</Link><Link to="/terms" className="hover:text-[var(--ink)] transition-colors">Terms</Link></p>
           </div>
         </div>
@@ -242,7 +242,7 @@ function Hero() {
       </div>
 
       <div className="wrap relative flex-1 flex flex-col justify-center py-14 pointer-events-none">
-        <p className="label enter" style={{ animationDelay: "60ms" }}>// VutaLead — technology & digital partner, Dubai ⇄ Tanzania</p>
+        <p className="label enter" style={{ animationDelay: "60ms" }}>// VutaLead — technology & digital partner, Dar es Salaam, Tanzania</p>
         <h1 className="h-display enter" style={{ animationDelay: "140ms", fontSize: "clamp(46px,7.6vw,110px)" }}>
           We build the tech.<br /><span className="h-outline">You lead the growth.</span>
         </h1>
@@ -524,7 +524,7 @@ function WhoAmI() {
             <p>From cargo logistics to school systems and hospital booking, we build the digital infrastructure Tanzanian organisations run on: bilingual by default, mobile-first, made for the people who use it every day.</p>
           </div>
           <div className="mt-10 grid grid-cols-3 gap-6 max-w-[560px]">
-            {[["Based in", "Dubai, UAE"], ["Building since", "4+ years"], ["Education", "Computer Science"]].map(([k, v]) => (
+            {[["Based in", "Makumbusho, Kinondoni, Dar es Salaam"], ["Building since", "4+ years"], ["Education", "Computer Science"]].map(([k, v]) => (
               <div key={k} className="border-t border-[var(--line)] pt-4"><p className="mono text-[12px] text-[var(--muted)]">{k}</p><p className="mono text-[13px] mt-2">{v}</p></div>
             ))}
           </div>
@@ -669,7 +669,7 @@ export function About() {
   return (
     <>
       <Page>
-        <PageHead label="about" title={<>Built in Dubai.<br /><span className="h-outline">Focused on Tanzania.</span></>} />
+        <PageHead label="about" title={<>Built in Dar es Salaam.<br /><span className="h-outline">Focused on Tanzania.</span></>} />
       </Page>
       <div className="-mt-[clamp(140px,16vw,220px)]"><WhoAmI /></div>
       <WhatWeDo />

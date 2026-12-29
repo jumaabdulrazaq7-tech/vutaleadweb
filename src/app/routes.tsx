@@ -77,12 +77,12 @@ function Privacy() {
     <LegalPage
       title="Privacy Policy"
       intro="This policy explains what information VutaLead collects, how we use it, who we share it with, and the choices you have. It applies to our website and to the services we deliver for clients."
-      note="This draft reflects standard practice written around how VutaLead actually operates, and is not legal advice. Because we are based in the UAE and serve clients in Tanzania, it should be reviewed by a local advocate before it is relied on — in particular to confirm alignment with Tanzania's Personal Data Protection Act, 2022 and the requirements of the Personal Data Protection Commission."
+      note="This draft reflects standard practice written around how VutaLead actually operates, and is not legal advice. It should be reviewed by a local advocate before it is relied on — in particular to confirm alignment with Tanzania's Personal Data Protection Act, 2022 and the requirements of the Personal Data Protection Commission."
     >
       <LegalSection n={1} title="Who We Are">
         <p>
           VutaLead ("VutaLead," "we," "us," or "our") is a technology and digital solutions company founded
-          by Abdulrazaq Juma, based in Dubai, UAE, providing website, software, design, marketing, and
+          by Abdulrazaq Juma, based in Makumbusho, Kinondoni, Dar es Salaam, Tanzania, providing website, software, design, marketing, and
           automation services primarily to businesses, schools, and hospitals/dispensaries in Tanzania.
         </p>
         <p>
@@ -193,7 +193,7 @@ function Privacy() {
           </li>
           <li className="flex gap-3">
             <span className="text-[var(--accent)] select-none">—</span>
-            <span>Based in: Dubai, UAE — serving clients in Tanzania</span>
+            <span>Based in: Makumbusho, Kinondoni, Dar es Salaam, Tanzania</span>
           </li>
         </ul>
       </LegalSection>
@@ -214,7 +214,7 @@ function Terms() {
     <LegalPage
       title="Terms of Service"
       intro="These Terms govern any project, service, or engagement between VutaLead and its clients — what we deliver, how proposals and payment work, who owns what, and the law that applies."
-      note="This draft reflects how VutaLead actually works — project-based web and software delivery, WhatsApp-first communication, TSh pricing, and a Dubai-based founder serving Tanzanian clients — and is not legal advice. Have a local advocate review it before publishing, especially Sections 5 (Payment Terms), 7 (Intellectual Property) and 12 (Governing Law), since cross-border contract enforceability between Tanzania and the UAE is worth confirming properly."
+      note="This draft reflects how VutaLead actually works — project-based web and software delivery, WhatsApp-first communication, TSh pricing, and a Dar es Salaam-based founder serving Tanzanian clients — and is not legal advice. Have a local advocate review it before publishing, especially Sections 5 (Payment Terms), 7 (Intellectual Property) and 12 (Governing Law)."
     >
       <LegalSection n={1} title="About These Terms">
         <p>
